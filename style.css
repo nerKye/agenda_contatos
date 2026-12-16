@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F1EC;
+    color: #1E1E1E;
+}
+
+.container {
+    max-width: 640px;
+    margin: 56px auto;
+    padding: 0 20px;
+}
+
+.cabecalho {
+    margin-bottom: 24px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.contador {
+    margin-top: 4px;
+    color: #6E6259;
+}
+
+/* Formulário */
+.formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    align-items: end;
+    gap: 12px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #D9CFC2;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: 2px solid #005C4D;
+    border-color: #005C4D;
+}
+
+button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #005C4D;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #004A3E;
+}
+
+/* Mensagem */
+.mensagem {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.mensagem:empty {
+    display: none;
+}
+
+.mensagem--sucesso {
+    background-color: #E3F5EA;
+    color: #1B6B3A;
+}
+
+.mensagem--erro {
+    background-color: #FDE8E6;
+    color: #B3261E;
+}
+
+/* Tabela */
+.tabela {
+    width: 100%;
+    margin-top: 24px;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+th,
+td {
+    padding: 14px 20px;
+    text-align: left;
+}
+
+th {
+    background-color: #005C4D;
+    color: #FFFFFF;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #FAF7F2;
+}
+
+tbody tr + tr td {
+    border-top: 1px solid #EFE7DC;
+}
+
+.vazio td {
+    color: #6E6259;
+    text-align: center;
+}
+
+/* Celular */
+@media (max-width: 560px) {
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+
+    th,
+    td {
+        padding: 12px 14px;
+    }
+}
